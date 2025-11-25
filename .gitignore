@@ -1,0 +1,44 @@
+#在jxps-is-zynq-xpr文件夹下有xpr文件，复制到根目录即可打开工程
+#根目录下的xpr不需要版本管理，这是包含了大量自动生成、临时性和本地环境信息的工作状态文件
+/xinlix_7010.xpr
+
+# 忽略 Vivado 运行和生成目录
+xinlix_7010.runs/
+xinlix_7010.sim/
+xinlix_7010.ip_user_files/
+xinlix_7010.hw/
+xinlix_7010.cache/
+
+# 忽略 Vivado 工具生成的临时文件和目录
+.Xil/
+*.jou
+*.log
+*.str
+*.tmp
+
+# 忽略 Vivado 生成的备份文件
+*~
+
+# 忽略 sdk生成的配置文件
+/xinlix_7010.sdk/.metadata
+/xinlix_7010.sdk/core_code/Debug
+/xinlix_7010.sdk/core_code_bsp/ps7_cortexa9_0
+/xinlix_7010.sdk/core_design_wrapper_hw_platform_0
+/xinlix_7010.sdk/webtalk
+/xinlix_7010.sdk/RemoteSystemsTempFiles
+xinlix_7010.sdk/core_design_wrapper.hdf
+xinlix_7010.sdk/core_code/src/Xilinx.spec
+
+#忽略自动生成的设计仿真文件
+/xinlix_7010.srcs/sources_1/bd/core_design/ip
+/xinlix_7010.srcs/sources_1/bd/core_design/ipshared
+xinlix_7010.srcs/sources_1/bd/core_design/core_design.bxml
+xinlix_7010.srcs/sources_1/bd/core_design/core_design_ooc.xdc
+/xinlix_7010.srcs/sources_1/bd/core_design/hw_handoff
+/xinlix_7010.srcs/sources_1/bd/core_design/sim
+/xinlix_7010.srcs/sources_1/bd/core_design/synth
+/xinlix_7010.srcs/sources_1/bd/core_design/ui
+/xinlix_7010.sdk/system.hdf_expanded
+/xinlix_7010.sdk/.sdk/launch_scripts
+/xinlix_7010.srcs/sources_1/bd/core_design/hdl
+
